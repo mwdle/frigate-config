@@ -18,7 +18,7 @@ Timezone=local
 Volume=%h/containers/frigate/config:/config:U,Z
 Volume=%h/containers/frigate/media:/media/frigate:U,Z
 
-Tmpfs=/tmp/cache:noexec,nosuid,size=1G
+Tmpfs=/tmp/cache:noexec,nosuid,nodev,size=1G
 ShmSize=256M
 
 NoNewPrivileges=true
